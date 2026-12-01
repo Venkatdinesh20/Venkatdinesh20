@@ -18,7 +18,7 @@
 
 I'm **VenkatDinesh Pasupuleti**, a **Senior AI/ML Engineer** with **8+ years** of experience designing and shipping production-grade AI systems — from agentic LLM pipelines to fraud-detection models running at scale. I care about building things that are defensible under questioning: grounded, evaluated, monitored, and audit-ready, not just demo-ready.
 
-- 💼 Currently **Principal Consultant DX at Infosys**, working as a **Prompt & AI Engineer** on a client engagement — improving RAG answer quality for customer support (ingestion, structure-aware chunking, LLM evaluation)
+- 💼 Currently **Principal Consultant DX at Infosys Canada**, working as a **Prompt & AI Engineer** on a client engagement — improving RAG answer quality for customer support (ingestion, structure-aware chunking, LLM evaluation)
 - 🟩 **NVIDIA-Certified Professional: Agentic AI** (Nov 2026) · [verify](https://credential.nvidia.com/cd417bb9-e07b-4ca2-bad6-9e048c2fa062)
 - 🔭 Also building **agentic AI systems** with LangGraph — orchestrator + specialist agents, guardrails, and human-in-the-loop escalation
 - 🧠 Deep focus on **RAG & retrieval** — hybrid BM25 + FAISS, reranking, citation enforcement, and refusal-over-hallucination design
