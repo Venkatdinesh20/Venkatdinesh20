@@ -19,12 +19,39 @@
 I'm **VenkatDinesh Pasupuleti**, a **Senior AI/ML Engineer** with **8+ years** of experience designing and shipping production-grade AI systems — from agentic LLM pipelines to fraud-detection models running at scale. I care about building things that are defensible under questioning: grounded, evaluated, monitored, and audit-ready, not just demo-ready.
 
 - 💼 Currently **Principal Consultant DX at Infosys Canada**, working as a **Prompt & AI Engineer** on a client engagement — improving RAG answer quality for customer support (ingestion, structure-aware chunking, LLM evaluation)
-- 🟩 **NVIDIA-Certified Professional: Agentic AI** (Nov 2026) · [verify](https://credential.nvidia.com/cd417bb9-e07b-4ca2-bad6-9e048c2fa062)
 - 🔭 Also building **agentic AI systems** with LangGraph — orchestrator + specialist agents, guardrails, and human-in-the-loop escalation
 - 🧠 Deep focus on **RAG & retrieval** — hybrid BM25 + FAISS, reranking, citation enforcement, and refusal-over-hallucination design
 - 📊 8 years turning **ML models into regulated, production systems** — fraud/credit-risk scoring with full audit trails and explainability
 - 🎥 I create content on **YouTube, Medium, and Instagram**, breaking down AI/ML engineering for practitioners
 - ☕ Fun fact: my best architecture decisions happen somewhere between the second cup of coffee and the first failed unit test
+
+<br/>
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Helix RAG**](https://github.com/Venkatdinesh20/Helix_Rag) · [live demo](https://venkatdinesh-rag.hf.space) | Production-style RAG: hybrid BM25 + FAISS retrieval (RRF), cross-encoder reranking, cited answers, guardrails, per-query tracing, 214 automated tests | Python · FastAPI · FAISS · OpenAI · Docker · HF Spaces |
+| [**RegGuard**](https://github.com/Venkatdinesh20/regguard-agent) | Multi-agent AML investigation: LLM supervisor + 4 specialist agents, deterministic risk engine, 8 guardrails, human-in-the-loop approval; 154 tests, 96% coverage | LangGraph · FastAPI · Pydantic v2 |
+| [**Credit Risk Prediction**](https://github.com/Venkatdinesh20/Capstone_Project) | Default-risk scoring on the Home Credit dataset (68 linked tables) with a focus on model stability | Python · LightGBM · XGBoost |
+| [**Satellite Scene CNN**](https://github.com/Venkatdinesh20/Deeplearning) | Aerial/satellite scene classification with transfer learning and augmentation | Keras · CNN |
+| [**Farm Yield Prediction**](https://github.com/Venkatdinesh20/Hackathon_Farm_Predictions) | INSOFE hackathon, ranked 8/120 | Python · XGBoost · Random Forest |
+| [**WECL Cricket Analytics**](https://github.com/Venkatdinesh20/WECL-Cricket-Analytics) | EDA and Power BI dashboard over 844 player records | Python · Power BI |
+| [**EventFlow**](https://github.com/Venkatdinesh20/eventflow-analytics_attendance-tracker) | Digital attendance and participation tracker for campus events | JavaScript · React Native |
+| [**Portfolio**](https://github.com/Venkatdinesh20/Venkat_Portfolio) · [site](https://venkatdinesh.vercel.app) | Portfolio with a Claude-powered chat assistant | HTML · JS · Vercel |
+
+<br/>
+
+## 📜 Certifications
+
+- 🟩 **NVIDIA-Certified Professional: Agentic AI** — NVIDIA, 2026 · [verify](https://credential.nvidia.com/cd417bb9-e07b-4ca2-bad6-9e048c2fa062)
+- ⚙️ **Microsoft Certified: MLOps Engineer Associate (AI-300)** — 2026 · [verify](https://learn.microsoft.com/api/credentials/share/en-us/venkatdinesh-1995/AA9B73921556B45A)
+- ✨ **Build with Gemini** — Google Cloud, 2026 · [verify](https://www.credly.com/badges/10c4dc85-b24a-4e53-abce-b50d2f622e8e)
+- 🧩 **AI Engineer for Developers Associate** — DataCamp, 2026 · [verify](https://www.datacamp.com/certificate/AIEDA0015980374013)
+- 🏆 **Microsoft Certified: Azure Data Scientist Associate (DP-100)** — 2023 · [verify](https://learn.microsoft.com/api/credentials/share/en-us/venkatdinesh-1995/D349422484A448DF?sharingId=3038CD94F4173A79)
+- ⚡ **Prompt Engineering & Programming with OpenAI** — Columbia+, 2026
+- 🌐 **Introduction to Responsible AI** and **Introduction to Large Language Models** — Google Cloud, 2025
+- 🥇 **INSOFE National Hackathon** — ranked 8/120
 
 <br/>
 
@@ -158,7 +185,7 @@ I'm **VenkatDinesh Pasupuleti**, a **Senior AI/ML Engineer** with **8+ years** o
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkat-dinesh-s206/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/venkatdinesh/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://venkatdinesh.vercel.app/)
 
 </div>
