@@ -31,7 +31,7 @@ I'm **VenkatDinesh Pasupuleti**, a **Senior AI/ML Engineer** with **8+ years** o
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Helix RAG**](https://github.com/Venkatdinesh20/Helix_Rag) · [live demo](https://venkatdinesh-rag.hf.space) | Production-style RAG: hybrid BM25 + FAISS retrieval (RRF), cross-encoder reranking, cited answers, guardrails, per-query tracing, 214 automated tests | Python · FastAPI · FAISS · OpenAI · Docker · HF Spaces |
+| [**Helix RAG**](https://github.com/Venkatdinesh20/Helix_Rag) · [live demo](https://venkatdinesh-rag.hf.space) | Production-style RAG: hybrid BM25 + FAISS retrieval (RRF), cross-encoder reranking, cited answers, guardrails, per-query tracing, 222 automated tests, refusal-scored eval | Python · FastAPI · FAISS · OpenAI · Docker · HF Spaces |
 | [**RegGuard**](https://github.com/Venkatdinesh20/regguard-agent) | Multi-agent AML investigation: LLM supervisor + 4 specialist agents, deterministic risk engine, 8 guardrails, human-in-the-loop approval; 154 tests, 96% coverage | LangGraph · FastAPI · Pydantic v2 |
 | [**Credit Risk Prediction**](https://github.com/Venkatdinesh20/Capstone_Project) | Default-risk scoring on the Home Credit dataset (68 linked tables) with a focus on model stability | Python · LightGBM · XGBoost |
 | [**Satellite Scene CNN**](https://github.com/Venkatdinesh20/Deeplearning) | Aerial/satellite scene classification with transfer learning and augmentation | Keras · CNN |
