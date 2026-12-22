@@ -44,6 +44,7 @@ I'm **VenkatDinesh Pasupuleti**, a **Senior AI/ML Engineer** with **8+ years** o
 
 ## 📜 Certifications
 
+- 🐙 **GitHub Certified: Agentic AI Developer** — GitHub, 2026 · [verify](https://learn.microsoft.com/api/credentials/share/en-us/venkatdinesh-1995/CC36D08153384A24)
 - 🟩 **NVIDIA-Certified Professional: Agentic AI** — NVIDIA, 2026 · [verify](https://credential.nvidia.com/cd417bb9-e07b-4ca2-bad6-9e048c2fa062)
 - ⚙️ **Microsoft Certified: MLOps Engineer Associate (AI-300)** — 2026 · [verify](https://learn.microsoft.com/api/credentials/share/en-us/venkatdinesh-1995/AA9B73921556B45A)
 - ✨ **Build with Gemini** — Google Cloud, 2026 · [verify](https://www.credly.com/badges/10c4dc85-b24a-4e53-abce-b50d2f622e8e)
